@@ -297,3 +297,30 @@ body.light-mode section:not(.hero) {
     background: white;
     transform: scale(1.02);
 }
+
+/* Social Media Links */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #0f172a;
+    background: #38bdf8;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: white;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.4);
+}
+
