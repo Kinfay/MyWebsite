@@ -183,3 +183,77 @@ body.light-mode .skills div {
 body.light-mode section:not(.hero) {
     background: #f8fafc;
 }
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+    margin-bottom: 25px;
+    transition: 0.4s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.08);
+}
+/* Animated Skills */
+
+.skill-container {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 14px;
+    background: #334155;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    border-radius: 20px;
+    animation: fillSkill 2s ease forwards;
+}
+
+.html {
+    --skill-width: 85%;
+    background: #f97316;
+}
+
+.css {
+    --skill-width: 75%;
+    background: #3b82f6;
+}
+
+.javascript {
+    --skill-width: 60%;
+    background: #eab308;
+}
+
+.git {
+    --skill-width: 70%;
+    background: #22c55e;
+}
+
+@keyframes fillSkill {
+    from {
+        width: 0;
+    }
+    to {
+        width: var(--skill-width);
+    }
+}
